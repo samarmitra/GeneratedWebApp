@@ -34,6 +34,23 @@ GeneratedWebApp/
 ├── css/                ← Stylesheets
 ├── js/                 ← JavaScript files
 ├── Images/             ← Image assets
+│
+├── PrimaryCore2008/        ← Core business logic library
+├── PrimaryPageControls2008/← Custom ASP.NET controls library  
+├── PrimarySecurity/        ← Security & authentication library
+├── GSACaughtException/     ← Exception handling library
+│
+├── Properties/         
+│   └── AssemblyInfo.cs
+├── Default.aspx        ← Sample landing page
+├── Web.config          ← ASP.NET configuration
+├── STRUCTURE.md        ← Detailed structure guide
+├── CLASS_LIBRARIES_SETUP.md ← Class library setup guide
+└── GeneratedWebApp.csproj
+```
+
+**Based on MedSuites2.0_2023 enterprise structure** (includes 4 class library projects)
+├── Images/             ← Image assets
 ├── Properties/         
 │   └── AssemblyInfo.cs
 ├── Default.aspx        ← Sample landing page

@@ -46,6 +46,12 @@ GeneratedWebApp/
 ├── css/                    ← Stylesheets
 ├── js/                     ← JavaScript
 ├── Images/                 ← Images
+│
+├── PrimaryCore2008/        ← Class library (copied from MedSuites)
+├── PrimaryPageControls2008/← Class library (copied from MedSuites)
+├── PrimarySecurity/        ← Class library (copied from MedSuites)
+├── GSACaughtException/     ← Class library (copied from MedSuites)
+│
 ├── Default.aspx           ← Dashboard equivalent
 └── Web.config
 ```

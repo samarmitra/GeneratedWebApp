@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5304D3EC-E0D9-40A5-9336-0E673E9F4CCC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PrimarySecurity</RootNamespace>
+    <AssemblyName>PrimarySecurity</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.CDO">
+      <HintPath>..\..\..\..\Downloads\Interop.CDO.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AesEncryption.cs" />
+    <Compile Include="Class1.cs" />
+    <Compile Include="EncryptFile.cs" />
+    <Compile Include="Encryption64.cs" />
+    <Compile Include="PasswordHash.cs" />
+    <Compile Include="PrimaryCrypt.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QueryString.cs" />
+    <Compile Include="SecFunctionGroupItem.cs" />
+    <Compile Include="SecFunctionGroupList.cs" />
+    <Compile Include="SecFunctionItem.cs" />
+    <Compile Include="SecFunctionList.cs" />
+    <Compile Include="SecGroupItem.cs" />
+    <Compile Include="SecGroupList.cs" />
+    <Compile Include="SecGroupUserItem.cs" />
+    <Compile Include="SecGroupUserList.cs" />
+    <Compile Include="SecLogin.cs" />
+    <Compile Include="Security.cs" />
+    <Compile Include="SecurityKey.cs" />
+    <Compile Include="TripleDesHelper.cs" />
+    <Compile Include="UsersItem.cs" />
+    <Compile Include="UsersList.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GSACaughtException\GSACaughtException.csproj">
+      <Project>{D1ACA557-70F1-4B0C-BCEA-9AB765BFC0B1}</Project>
+      <Name>GSACaughtException</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PrimaryCore2008\PrimaryCore2008.csproj">
+      <Project>{08F9CD44-8D94-4062-B3A4-FFD919FEB44A}</Project>
+      <Name>PrimaryCore2008</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
