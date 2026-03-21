@@ -1,0 +1,53 @@
+{
+  "projectName": "GeneratedWebApp",
+  "projectRoot": "C:\\Projects\\codeG-sfx-project\\GeneratedWebApp",
+  "targetFramework": ".NET Framework 4.8",
+  "projectType": "ASP.NET Web Forms",
+  
+  "directories": {
+    "pages": "Pages",
+    "userControls": "UserControls",
+    "masterPages": "MasterPages",
+    "appCode": "App_Code",
+    "admin": "Admin",
+    "css": "css",
+    "javascript": "js",
+    "images": "Images",
+    "appData": "App_Data"
+  },
+  
+  "featureModules": [
+    "Personnel",
+    "Evaluation",
+    "Management",
+    "Registration",
+    "Admin"
+  ],
+  
+  "namingConventions": {
+    "pages": "{FeatureName}/{PageName}.aspx",
+    "userControls": "UserControls/{ControlName}.ascx",
+    "masterPages": "MasterPages/{MasterName}.master",
+    "codeFiles": "App_Code/{ClassName}.cs"
+  },
+  
+  "baseStructure": "MedSuites2.0_2023",
+  
+  "defaultNamespace": "GeneratedWebApp",
+  
+  "references": {
+    "required": [
+      "System.Web",
+      "System.Web.Extensions",
+      "System.Data",
+      "System.Configuration"
+    ]
+  },
+  
+  "notes": [
+    "This configuration mirrors the MedSuites2.0_2023 project structure",
+    "Feature modules are organized in separate subdirectories under Pages/",
+    "User controls are centralized in UserControls/ directory",
+    "All generated files should include proper namespaces and code-behind"
+  ]
+}
